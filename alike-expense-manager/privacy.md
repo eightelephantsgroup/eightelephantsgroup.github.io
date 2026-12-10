@@ -3,7 +3,7 @@
 - **App:** aLike Expense Manager
 - **Developer:** Eight Elephants Group
 - **Package:** com.eightelephantsgroup.expmanager
-- **Effective date:** 20 June 2026
+- **Effective date:** 10 December 2026 (version 1.4.0; previous version 20 June 2026)
 - **Contact:** eightelephantsgroup@gmail.com
 
 ## The short version
@@ -17,6 +17,7 @@ aLike is an **offline expense manager**. Your financial data lives on your phone
 - Transactions, accounts, categories, budgets, recurring rules, tags
 - App settings (theme, currency, notifications, lock PIN)
 - Your voice when using voice entry (processed locally by Whisper, then discarded)
+- Receipts you share to aLike Quick Add (read on your phone, then discarded — see below), and what the app remembers from them: the payee's last category and account, and the receipt's reference number so it can warn you before you add the same payment twice
 
 ## What permissions we use, and why
 
@@ -27,6 +28,15 @@ aLike is an **offline expense manager**. Your financial data lives on your phone
 - **Foreground service (FOREGROUND_SERVICE / FOREGROUND_SERVICE_DATA_SYNC)** — used only briefly while a voice-recognition model download is in progress, so it can continue and show a progress notification.
 - **Boot completed (RECEIVE_BOOT_COMPLETED )** — a normal Android permission with no runtime prompt. After the phone reboots, Android wipes its alarm queue; this permission lets the app re-arm its two scheduled alarms (the optional daily summary notification at 23:59 and the recurring-rule daily catch-up at 00:01). It touches no user data and triggers no network activity.
 
+
+## Adding from a payment receipt (aLike Quick Add)
+
+When you share a payment receipt (an image, a PDF or text) to **aLike Quick Add** from another app:
+
+- The text is read **on your phone** by Google's ML Kit text recognition, which is built into the app. The receipt is **not uploaded** anywhere.
+- The shared file is copied into the app's temporary storage only while the Quick Add window is open, and **deleted when it closes** (or at the start of the next share, if Android closed the app first). The receipt image is not kept.
+- If you tap Add, the app saves the transaction, and — as text only — the payee's category and account (to fill them in next time) and the receipt's reference number (to warn you about duplicates). These stay in the app's database on your device and are included in your backups like your other data.
+- Only what you share is read. The app has no access to your other apps, messages or notifications.
 
 ## Optional Google Drive backup
 
@@ -81,6 +91,7 @@ If you upgrade to Pro:
 ## Analytics, advertising, third-party SDKs
 
 - **No analytics SDK**. We do not collect crash reports, usage stats, or any telemetry.
+- **Google libraries with their usage logging switched off.** The app uses Google Play Billing (for the Pro purchase) and Google ML Kit text recognition (for reading receipts on your phone). These libraries include an optional component that can send diagnostic and usage information to Google; aLike Expense Manager switches that component off, so neither library sends such information from the app.
 - **No advertising**. The app has no ads and no advertising IDs are accessed.
 - **No tracking**. We do not share any data with third parties because we do not collect any data to share.
 

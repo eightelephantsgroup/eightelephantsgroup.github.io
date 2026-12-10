@@ -7,8 +7,11 @@ Track every spend. See where your money goes. Set budgets. Get reports. All with
 ## Features
 
 - **Fast entry** — numpad, keyboard, or voice. Voice runs entirely on-device.
+- **Add from a payment receipt** — share a receipt from your payment app to aLike Quick Add; the amount, payee and date are filled in, and the category is remembered for each payee. The receipt is read on your phone.
+- **Ask your data** — ask about your money in plain English or Hinglish, answered offline.
 - **Accounts, categories, budgets, recurring rules, tags.** Everything you need to organize a real financial life.
-- **Reports + filters** — the heart of the app. Slice transactions any way you want and see the patterns.
+- **Reports + filters** — the heart of the app. A reports dashboard plus 21 built-in reports; slice transactions any way you want and see the patterns.
+- **Search and export** — find any transaction by its words or amount; export to CSV or PDF.
 - **App lock** — PIN or biometric, your choice.
 - **Multi-currency.** Set a different currency per account.
 - **Truly offline.** Voice, reports, backups, every screen works without a network connection.
@@ -21,7 +24,7 @@ Your transactions stay on your device. We have no servers and no analytics. Read
 
 ## Download
 
-Coming soon to Google Play.
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.eightelephantsgroup.expmanager). Free, with an optional one-time Pro upgrade.
 
 ## Resources
 
