@@ -13,7 +13,7 @@ Track every spend. See where your money goes. Set budgets. Get reports. All with
 - **Reports + filters** — the heart of the app. A reports dashboard plus 21 built-in reports; slice transactions any way you want and see the patterns.
 - **Search and export** — find any transaction by its words or amount; export to CSV or PDF.
 - **App lock** — PIN or biometric, your choice.
-- **Multi-currency.** Set a different currency per account.
+- **Any currency.** Pick yours, and change it later without changing your amounts.
 - **Truly offline.** Voice, reports, backups, every screen works without a network connection.
 - Google Drive backup (optional, opt-in, sandboxed to your own private Drive app folder).
 

@@ -2,6 +2,14 @@
 
 This page lists every public release. The most recent version is at the top.
 
+## v1.5.0 — December 2026
+
+- **Easier to read** — clearer text colors, shorter words, and nothing cut off when your phone uses large text.
+- **Number format** — amounts follow your currency, or choose Indian or Western in Settings.
+- **Notifications** — over-budget alerts no longer repeat, notifications can be marked as read, and the daily summary arrives even when your phone delays it.
+- **Reports** count all of today, with clearer charts and dates. New names: Balance forecast (was Cash flow forecast), Accounts compared (was Cross-account) and Period change (was Period delta).
+- Changing the currency never changes an amount.
+
 ## v1.4.0 — December 2026
 
 - **Add from a payment receipt** — share a receipt from your payment app to aLike Quick Add. The amount, payee and date are filled in, the category you chose for that payee is remembered, and the app warns you before you add the same payment twice. The receipt is read on your phone and the image isn't kept.
